@@ -1,5 +1,5 @@
 {
-  "name": "Shadow",
+  "name": "RamBulider",
   "build": {
     "dockerfile": "Dockerfile"
   },
