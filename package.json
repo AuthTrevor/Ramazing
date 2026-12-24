@@ -35,7 +35,7 @@
     "express-session": "^1.18.2",
     "http": "^0.0.1-security",
     "jsdom": "^24.0.0",
-    "terser": "^5.31.6",
+    "terser": "^5.51.3",
     "ws": "^8.23.2"
   },
   "devDependencies": {
